@@ -1,0 +1,16 @@
+#  data handling
+numpy
+pandas
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Feature selection and interpretability
+shap
+
+# Notebook tools
+ipykernel
+jupyter
+tqdm
